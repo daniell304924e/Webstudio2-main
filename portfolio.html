@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Портфоліо</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/portfolio.css" />
+  </head>
+  <body>
+    <header class="container header">
+      <a class="logo" href="./index.html"><span>Web</span>studio</a>
+      <nav class="nav">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a class="nav-link" href="./index.html">Cтудія</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./portfolio.html">Портфоліо</a>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="">Контакти</a></li>
+        </ul>
+      </nav>
+      <ul class="header-contact">
+        <li class="header-item">
+          <a class="contact-email" href="" class="">
+            <svg class="header-link">
+              <use href="./images/symbol-defs.svg#icon-email"></use>
+            </svg>
+            info@devstudio.com
+          </a>
+        </li>
+        <li class="header-item">
+          <a class="contact-phone" href="">
+            <svg class="header-link">
+              <use href="./images/symbol-defs.svg#icon-smartphone"></use>
+            </svg>
+            +38 096 111 11 11</a
+          >
+        </li>
+      </ul>
+      <button type="button" data-menu-open class="btn-menu-open">
+        <svg class="menu-open-svg">
+          <use href="./images/symbol-defs.svg#icon-menu"></use>
+        </svg>
+      </button>
+      <div class="menu is-hidden" data-menu>
+        <div class="container">
+          <button type="button" data-menu-close class="btn-menu-close">
+            <svg class="menu-close-svg">
+              <use href="./images/symbol-defs.svg#icon-krestic"></use>
+            </svg>
+          </button>
+          <nav class="nav-menu">
+            <ul class="nav-menu-list">
+              <li class="nav-menu-item">
+                <a class="nav-menu-link" href="">Cтудія</a>
+              </li>
+              <li class="nav-menu-item">
+                <a class="nav-menu-link" href="./portfolio.html">Портфоліо</a>
+              </li>
+              <li class="nav-menu-item">
+                <a class="nav-menu-link" href="">Контакти</a>
+              </li>
+            </ul>
+          </nav>
+          <ul class="menu-contact">
+            <li class="menu-item">
+              <a class="menu-contact-phone" href=""> +38 096 111 11 11</a>
+            </li>
+            <li class="menu-item">
+              <a class="menu-contact-email" href="" class="">
+                info@devstudio.com
+              </a>
+            </li>
+          </ul>
+          <ul class="menu-program">
+            <li class="program-item">
+              <a href="" class="program-link">Instagram</a>
+            </li>
+            <li class="program-item">
+              <a href="" class="program-link">Twitter</a>
+            </li>
+            <li class="program-item">
+              <a href="" class="program-link">Facebook</a>
+            </li>
+            <li class="program-item">
+              <a href="" class="program-link">LinkedIn</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <section class="container portfolio">
+      <ul class="filter-list">
+        <li class="filter-item"><a class="filter-link" href="">усі</a></li>
+        <li class="filter-item"><a class="filter-link" href="">веб-сайт</a></li>
+        <li class="filter-item"><a class="filter-link" href="">додатки</a></li>
+        <li class="filter-item"><a class="filter-link" href="">дизайн</a></li>
+        <li class="filter-item">
+          <a class="filter-link" href="">маркетинг</a>
+        </li>
+      </ul>
+
+      <ul class="projects-list">
+        <li class="project-item">
+          <img
+            srcset="./images/noutX1.jpg 1x, ./images/noutX2.jpg 2x"
+            class="project-image"
+            src="./images/noutX1.jpg"
+            alt=""
+          />
+          <p class="portfolio-text">
+            Ресурс пропонує комплексні<br />
+            пропозиції з різним рівнем<br />
+            функціоналу та сервісів. Все це<br />
+            дозволить відвідувачу отримати<br />
+            вичерпні відомості про компанію<br />
+            чи приватну особу.
+          </p>
+          <h4 class="project-title">Технокряк</h4>
+          <p class="project-category">Веб-сайт</p>
+        </li>
+        <li class="project-item">
+          <img
+            srcset="./images/posterX1.jpg 1x, ./images/posterX2.jpg 2x"
+            class="project-image"
+            src="./images/posterX1.jpg"
+            alt=""
+          />
+          <p class="portfolio-text">
+            Ресурс пропонує комплексні<br />
+            пропозиції з різним рівнем<br />
+            функціоналу та сервісів. Все це<br />
+            дозволить відвідувачу отримати<br />
+            вичерпні відомості про компанію<br />
+            чи приватну особу.
+          </p>
+          <h4 class="project-title">Постер New Orlean vs Golden Star</h4>
+          <p class="project-category">Дизайн</p>
+        </li>
+        <li class="project-item">
+          <img
+            srcset="./images/SeafoodX1.jpg 1x, ./images/SeafoodX2.jpg 2x"
+            class="project-image"
+            src="./images/SeafoodX1.jpg"
+            alt=""
+          />
+          <p class="portfolio-text">
+            Ресурс пропонує комплексні<br />
+            пропозиції з різним рівнем<br />
+            функціоналу та сервісів. Все це<br />
+            дозволить відвідувачу отримати<br />
+            вичерпні відомості про компанію<br />
+            чи приватну особу.
+          </p>
+          <h4 class="project-title">Ресторан Seafood</h4>
+          <p class="project-category">Додаток</p>
+        </li>
+        <li class="project-item">
+          <img
+            srcset="./images/naushnikX1.jpg 1x, ./images/naushnikX2.jpg 2x"
+            class="project-image"
+            src="./images/naushnikX1.jpg"
+            alt=""
+          />
+          <p class="portfolio-text">
+            Ресурс пропонує комплексні<br />
+            пропозиції з різним рівнем<br />
+            функціоналу та сервісів. Все це<br />
+            дозволить відвідувачу отримати<br />
+            вичерпні відомості про компанію<br />
+            чи приватну особу.
+          </p>
+          <h4 class="project-title">Проєкт Prime</h4>
+          <p class="project-category">Маркетинг</p>
+        </li>
+        <li class="project-item">
+          <img
+            srcset="./images/korobkaX1.jpg 1x, ./images/korobkaX2.jpg 2x"
+            class="project-image"
+            src="./images/korobkaX1.jpg"
+            alt=""
+          />
+          <p class="portfolio-text">
+            Ресурс пропонує комплексні<br />
+            пропозиції з різним рівнем<br />
+            функціоналу та сервісів. Все це<br />
+            дозволить відвідувачу отримати<br />
+            вичерпні відомості про компанію<br />
+            чи приватну особу.
+          </p>
+          <h4 class="project-title">Проєкт Boxes</h4>
+          <p class="project-category">Додаток</p>
+        </li>
+        <li class="project-item">
+          <img
+            srcset="./images/ekranX1.jpg 1x, ./images/ekranX2.jpg 2x"
+            class="project-image"
+            src="./images/ekranX1.jpg"
+            alt=""
+          />
+          <p class="portfolio-text">
+            Ресурс пропонує комплексні<br />
+            пропозиції з різним рівнем<br />
+            функціоналу та сервісів. Все це<br />
+            дозволить відвідувачу отримати<br />
+            вичерпні відомості про компанію<br />
+            чи приватну особу.
+          </p>
+          <h4 class="project-title">Inspiration has no Borders</h4>
+          <p class="project-category">Веб-сайт</p>
+        </li>
+        <li class="project-item">
+          <img
+            srcset="./images/knugaX1.jpg 1x, ./images/knugaX2.jpg 2x"
+            class="project-image"
+            src="./images/knugaX1.jpg"
+            alt=""
+          />
+          <p class="portfolio-text">
+            Ресурс пропонує комплексні<br />
+            пропозиції з різним рівнем<br />
+            функціоналу та сервісів. Все це<br />
+            дозволить відвідувачу отримати<br />
+            вичерпні відомості про компанію<br />
+            чи приватну особу.
+          </p>
+          <h4 class="project-title">Видання Limited Edition</h4>
+          <p class="project-category">Дизайн</p>
+        </li>
+        <li class="project-item">
+          <img
+            srcset="./images/labX1.jpg 1x, ./images/labX2.jpg 2x"
+            class="project-image"
+            src="./images/labX1.jpg"
+            alt=""
+          />
+          <p class="portfolio-text">
+            Ресурс пропонує комплексні<br />
+            пропозиції з різним рівнем<br />
+            функціоналу та сервісів. Все це<br />
+            дозволить відвідувачу отримати<br />
+            вичерпні відомості про компанію<br />
+            чи приватну особу.
+          </p>
+          <h4 class="project-title">Проєкт LAB</h4>
+          <p class="project-category">Маркетинг</p>
+        </li>
+        <li class="project-item">
+          <img
+            srcset="./images/nout&rukiX1.jpg 1x, ./images/nout&rukiX2.jpg 2x"
+            class="project-image"
+            src="./images/nout&rukiX1.jpg"
+            alt=""
+          />
+          <p class="portfolio-text">
+            Ресурс пропонує комплексні<br />
+            пропозиції з різним рівнем<br />
+            функціоналу та сервісів. Все це<br />
+            дозволить відвідувачу отримати<br />
+            вичерпні відомості про компанію<br />
+            чи приватну особу.
+          </p>
+          <h4 class="project-title">Growing Business</h4>
+          <p class="project-category">Додаток</p>
+        </li>
+      </ul>
+    </section>
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-list">
+          <div class="footer-up-line">
+            <div class="footer-address">
+              <a class="footer-logo logo" href=""><span>Web</span>studio</a>
+              <address class="footer-info">
+                <ul class="address-list">
+                  <li class="address-item">
+                    <a class="address-link" href=""
+                      >Київ, пр-т Лесі Українки, 26</a
+                    >
+                  </li>
+                  <li class="address-item">
+                    <a class="address-link" href="">info@devstudio.com</a>
+                  </li>
+                  <li class="address-item">
+                    <a class="address-link" href="">+38 096 111 11 11</a>
+                  </li>
+                </ul>
+              </address>
+            </div>
+            <div class="footer-icone-div">
+              <h2 class="footer-icone-title">приєднуйтесь</h2>
+              <ul class="footer-icone">
+                <li class="icone-item">
+                  <a href="" class="footer-link">
+                    <svg class="footer-svg">
+                      <use href="./images/symbol-defs.svg#icon-instagram"></use>
+                    </svg>
+                  </a>
+                </li>
+                <li class="icone-item">
+                  <a href="" class="footer-link">
+                    <svg class="footer-svg">
+                      <use href="./images/symbol-defs.svg#icon-twitter"></use>
+                    </svg>
+                  </a>
+                </li>
+                <li class="icone-item">
+                  <a href="" class="footer-link">
+                    <svg class="footer-svg">
+                      <use href="./images/symbol-defs.svg#icon-facebook"></use>
+                    </svg>
+                  </a>
+                </li>
+                <li class="icone-item">
+                  <a href="" class="footer-link">
+                    <svg class="footer-svg">
+                      <use href="./images/symbol-defs.svg#icon-linkedin"></use>
+                    </svg>
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <div class="mailing">
+              <h2 class="mailing-title">Підпишіться на розсилку</h2>
+              <div class="mailing-form">
+                <input
+                  type="email"
+                  placeholder="E-mail"
+                  class="mailing-input"
+                />
+                <button type="submit" class="mailing-btn">Підписатися</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

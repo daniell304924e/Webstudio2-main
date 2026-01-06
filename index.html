@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Webstudio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/main.css" />
+  </head>
+  <body>
+    <header class="container header">
+      <a class="logo" href="./index.html"><span>Web</span>studio</a>
+      <nav class="nav">
+        <ul class="nav-list">
+          <li class="nav-item"><a class="nav-link" href="">Cтудія</a></li>
+          <li class="nav-item">
+            <a class="nav-link" href="./portfolio.html">Портфоліо</a>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="">Контакти</a></li>
+        </ul>
+      </nav>
+      <ul class="header-contact">
+        <li class="header-item">
+          <a class="contact-email" href="" class="">
+            <svg class="header-link">
+              <use href="./images/symbol-defs.svg#icon-email"></use>
+            </svg>
+            info@devstudio.com
+          </a>
+        </li>
+        <li class="header-item">
+          <a class="contact-phone" href="">
+            <svg class="header-link">
+              <use href="./images/symbol-defs.svg#icon-smartphone"></use>
+            </svg>
+            +38 096 111 11 11</a
+          >
+        </li>
+      </ul>
+      <button type="button" data-menu-open class="btn-menu-open">
+        <svg class="menu-open-svg">
+          <use href="./images/symbol-defs.svg#icon-menu"></use>
+        </svg>
+      </button>
+      <div class="menu is-hidden" data-menu>
+        <div class="container">
+          <button type="button" data-menu-close class="btn-menu-close">
+            <svg class="menu-close-svg">
+              <use href="./images/symbol-defs.svg#icon-krestic"></use>
+            </svg>
+          </button>
+          <nav class="nav-menu">
+            <ul class="nav-menu-list">
+              <li class="nav-menu-item">
+                <a class="nav-menu-link" href="">Cтудія</a>
+              </li>
+              <li class="nav-menu-item">
+                <a class="nav-menu-link" href="./portfolio.html">Портфоліо</a>
+              </li>
+              <li class="nav-menu-item">
+                <a class="nav-menu-link" href="">Контакти</a>
+              </li>
+            </ul>
+          </nav>
+          <ul class="menu-contact">
+            <li class="menu-item">
+              <a class="menu-contact-phone" href=""> +38 096 111 11 11</a>
+            </li>
+            <li class="menu-item">
+              <a class="menu-contact-email" href="" class="">
+                info@devstudio.com
+              </a>
+            </li>
+          </ul>
+          <ul class="menu-program">
+            <li class="program-item">
+              <a href="" class="program-link">Instagram</a>
+            </li>
+            <li class="program-item">
+              <a href="" class="program-link">Twitter</a>
+            </li>
+            <li class="program-item">
+              <a href="" class="program-link">Facebook</a>
+            </li>
+            <li class="program-item">
+              <a href="" class="program-link">LinkedIn</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </header>
+    <main class="main">
+      <section class="hero">
+        <div class="container">
+          <h1 class="hero__title">
+            Ефективні рішення для<br />
+            вашого бізнесу
+          </h1>
+          <button type="button" class="hero__button" data-modal-open>
+            Замовити послугу
+          </button>
+        </div>
+      </section>
+      <section class="features">
+        <div class="container">
+          <ul class="features-list">
+            <li class="feature-item">
+              <h3 class="feature-title">УВАГА ДО ДЕТАЛЕЙ</h3>
+              <p class="feature-text">
+                Ідейні міркування, і навіть початок повсякденної роботи з
+                формування позиції.
+              </p>
+            </li>
+            <li class="feature-item">
+              <h3 class="feature-title">ПУНКТУАЛЬНІСТЬ</h3>
+              <p class="feature-text">
+                Завдання організації, особливо рамки і місце навчання кадрів
+                тягне у себе.
+              </p>
+            </li>
+            <li class="feature-item">
+              <h3 class="feature-title">ПЛАНУВАННЯ</h3>
+              <p class="feature-text">
+                Так само консультація з широким активом значною мірою зумовлює.
+              </p>
+            </li>
+            <li class="feature-item">
+              <h3 class="feature-title">СУЧАСНІ ТЕХНОЛОГІЇ</h3>
+              <p class="feature-text">
+                Значимість цих проблем настільки очевидна, що реалізація
+                планових завдань.
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="services">
+        <div class="container">
+          <h2 class="services__title">Чим ми займаємося</h2>
+          <ul class="services__list">
+            <li class="services__item">
+              <img
+                srcset="./images/PershyX1.jpg 1x, ./images/PershyX2.jpg 2x"
+                class="services__image"
+                src="./images/PershyX1.jpg"
+                alt=""
+              />
+              <p class="services__text">Десктопні додатки</p>
+            </li>
+            <li class="services__item">
+              <img
+                srcset="./images/DrygiX1.jpg 1x, ./images/DrygiX2.jpg 2x"
+                class="services__image"
+                src="./images/DrygiX1.jpg"
+                alt=""
+              />
+              <p class="services__text">Мобільні додатки</p>
+            </li>
+            <li class="services__item">
+              <img
+                srcset="./images/tretyX1.jpg 1x, ./images/tretyX2.jpg 2x"
+                class="services__image"
+                src="./images/tretyX2.jpg"
+                alt=""
+              />
+              <p class="services__text">Дизайнерські рішення</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="team">
+        <div class="container">
+          <h2 class="team-title">Наша команда</h2>
+          <ul class="team-list">
+            <li class="team-item">
+              <img
+                srcset="./images/igorX1.jpg 1x, ./images/igorX2.jpg 2x"
+                class="team-photo"
+                src="./images/igorX1.jpg"
+                alt=""
+              />
+              <h4 class="member-name">Ігор Дем'яненко</h4>
+              <p class="member-role">Product Designer</p>
+              <ul class="team-icone">
+                <li class="item-icone">
+                  <a href="" class="team-link">
+                    <svg class="team-svg">
+                      <use href="./images/symbol-defs.svg#icon-instagram"></use>
+                    </svg>
+                  </a>
+                </li>
+                <li class="item-icone">
+                  <a href="" class="team-link">
+                    <svg class="team-svg">
+                      <use href="./images/symbol-defs.svg#icon-twitter"></use>
+                    </svg>
+                  </a>
+                </li>
+                <li class="item-icone">
+                  <a href="" class="team-link">
+                    <svg class="team-svg">
+                      <use href="./images/symbol-defs.svg#icon-facebook"></use>
+                    </svg>
+                  </a>
+                </li>
+                <li class="item-icone">
+                  <a href="" class="team-link">
+                    <svg class="team-svg">
+                      <use href="./images/symbol-defs.svg#icon-linkedin"></use>
+                    </svg>
+                  </a>
+                </li>
+              </ul>
+            </li>
+            <li class="team-item">
+              <img
+                srcset="./images/olgaX1.jpg 1x, ./images/olgaX2.jpg 2x"
+                class="team-photo"
+                src="./images/olgaX1.jpg"
+                alt=""
+              />
+              <h4 class="member-name">Ольга Рєпіна</h4>
+              <p class="member-role">Frontend Developer</p>
+              <ul class="team-icone">
+                <li class="icone-team">
+                  <a href="" class="team-link">
+                    <svg class="team-svg">
+                      <use href="./images/symbol-defs.svg#icon-instagram"></use>
+                    </svg>
+                  </a>
+                </li>
+                <li class="icone-team">
+                  <a href="" class="team-link">
+                    <svg class="team-svg">
+                      <use href="./images/symbol-defs.svg#icon-twitter"></use>
+                    </svg>
+                  </a>
+                </li>
+                <li class="icone-team">
+                  <a href="" class="team-link">
+                    <svg class="team-svg">
+                      <use href="./images/symbol-defs.svg#icon-facebook"></use>
+                    </svg>
+                  </a>
+                </li>
+                <li class="icone-team">
+                  <a href="" class="team-link">
+                    <svg class="team-svg">
+                      <use href="./images/symbol-defs.svg#icon-linkedin"></use>
+                    </svg>
+                  </a>
+                </li>
+              </ul>
+            </li>
+            <li class="team-item">
+              <img
+                srcset="./images/mukolaX1.jpg 1x, ./images/mukolaX2.jpg 2x"
+                class="team-photo"
+                src="./images/mukolaX1.jpg"
+                alt=""
+              />
+              <h4 class="member-name">Микола Тарасов</h4>
+              <p class="member-role">Marketing</p>
+              <ul class="team-icone">
+                <li class="icone-item">
+                  <a href="" class="team-link">
+                    <svg class="team-svg">
+                      <use href="./images/symbol-defs.svg#icon-instagram"></use>
+                    </svg>
+                  </a>
+                </li>
+                <li class="icone-item">
+                  <a href="" class="team-link">
+                    <svg class="team-svg">
+                      <use href="./images/symbol-defs.svg#icon-twitter"></use>
+                    </svg>
+                  </a>
+                </li>
+                <li class="icone-item">
+                  <a href="" class="team-link">
+                    <svg class="team-svg">
+                      <use href="./images/symbol-defs.svg#icon-facebook"></use>
+                    </svg>
+                  </a>
+                </li>
+                <li class="icone-item">
+                  <a href="" class="team-link">
+                    <svg class="team-svg">
+                      <use href="./images/symbol-defs.svg#icon-linkedin"></use>
+                    </svg>
+                  </a>
+                </li>
+              </ul>
+            </li>
+            <li class="team-item">
+              <img
+                srcset="./images/muxaX1.jpg 1x, ./images/muxaX2.jpg 2x"
+                class="team-photo"
+                src="./images/muxaX1.jpg"
+                alt=""
+              />
+              <h4 class="member-name">Михайло Єрмаков</h4>
+              <p class="member-role">UI Designer</p>
+              <div>
+                <ul class="team-icone">
+                  <li class="icone-item">
+                    <a href="" class="team-link">
+                      <svg class="team-svg">
+                        <use
+                          href="./images/symbol-defs.svg#icon-instagram"
+                        ></use>
+                      </svg>
+                    </a>
+                  </li>
+                  <li class="icone-item">
+                    <a href="" class="team-link">
+                      <svg class="team-svg">
+                        <use href="./images/symbol-defs.svg#icon-twitter"></use>
+                      </svg>
+                    </a>
+                  </li>
+                  <li class="icone-item">
+                    <a href="" class="team-link">
+                      <svg class="team-svg">
+                        <use
+                          href="./images/symbol-defs.svg#icon-facebook"
+                        ></use>
+                      </svg>
+                    </a>
+                  </li>
+                  <li class="icone-item">
+                    <a href="" class="team-link">
+                      <svg class="team-svg">
+                        <use
+                          href="./images/symbol-defs.svg#icon-linkedin"
+                        ></use>
+                      </svg>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="customers">
+        <div class="container">
+          <h2 class="customers-title">Постійні клієнти</h2>
+          <ul class="customers-list">
+            <li>
+              <a href="" class="customers-link">
+                <svg class="customers-svg">
+                  <use
+                    href="./images/symbol-defs.svg#icon-pershi-company"
+                  ></use>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="" class="customers-link">
+                <svg class="customers-svg">
+                  <use href="./images/symbol-defs.svg#icon-drygi-company"></use>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="" class="customers-link">
+                <svg class="customers-svg">
+                  <use href="./images/symbol-defs.svg#icon-trety-company"></use>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="" class="customers-link">
+                <svg class="customers-svg">
+                  <use
+                    href="./images/symbol-defs.svg#icon-chetverty-company"
+                  ></use>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="" class="customers-link">
+                <svg class="customers-svg">
+                  <use href="./images/symbol-defs.svg#icon-paty-company"></use>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="" class="customers-link">
+                <svg class="customers-svg">
+                  <use
+                    href="./images/symbol-defs.svg#icon-shosti-company"
+                  ></use>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-list">
+          <div class="footer-up-line">
+            <div class="footer-address">
+              <a class="footer-logo logo" href=""><span>Web</span>studio</a>
+              <address class="footer-info">
+                <ul class="address-list">
+                  <li class="address-item">
+                    <a class="address-link" href=""
+                      >Київ, пр-т Лесі Українки, 26</a
+                    >
+                  </li>
+                  <li class="address-item">
+                    <a class="address-link" href="">info@devstudio.com</a>
+                  </li>
+                  <li class="address-item">
+                    <a class="address-link" href="">+38 096 111 11 11</a>
+                  </li>
+                </ul>
+              </address>
+            </div>
+            <div class="footer-icone-div">
+              <h2 class="footer-icone-title">приєднуйтесь</h2>
+              <ul class="footer-icone">
+                <li class="icone-item">
+                  <a href="" class="footer-link">
+                    <svg class="footer-svg">
+                      <use href="./images/symbol-defs.svg#icon-instagram"></use>
+                    </svg>
+                  </a>
+                </li>
+                <li class="icone-item">
+                  <a href="" class="footer-link">
+                    <svg class="footer-svg">
+                      <use href="./images/symbol-defs.svg#icon-twitter"></use>
+                    </svg>
+                  </a>
+                </li>
+                <li class="icone-item">
+                  <a href="" class="footer-link">
+                    <svg class="footer-svg">
+                      <use href="./images/symbol-defs.svg#icon-facebook"></use>
+                    </svg>
+                  </a>
+                </li>
+                <li class="icone-item">
+                  <a href="" class="footer-link">
+                    <svg class="footer-svg">
+                      <use href="./images/symbol-defs.svg#icon-linkedin"></use>
+                    </svg>
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <div class="mailing">
+              <h2 class="mailing-title">Підпишіться на розсилку</h2>
+              <div class="mailing-form">
+                <input
+                  type="email"
+                  placeholder="E-mail"
+                  class="mailing-input"
+                />
+                <button type="submit" class="mailing-btn">Підписатися</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <div class="backdrop is-hidden" data-modal>
+      <div class="modal">
+        <button type="button" data-modal-close class="close-button">
+          <svg class="close-button-svg">
+            <use href="./images/symbol-defs.svg#icon-krestic"></use>
+          </svg>
+        </button>
+        <h2 class="modal-title">
+          Залиште свої дані, ми вам<br />
+          передзвонимо
+        </h2>
+
+        <form class="modal-form">
+          <label class="modal-ladel"
+            >ім'я
+            <input type="text" class="modal-input" />
+            <svg class="modal-svg">
+              <use href="./images/symbol-defs.svg#icon-people"></use>
+            </svg>
+          </label>
+
+          <label class="modal-ladel"
+            >телефон
+            <input type="tel" class="modal-input" />
+            <svg class="modal-svg">
+              <use href="./images/symbol-defs.svg#icon-telephone"></use>
+            </svg>
+          </label>
+
+          <label class="modal-ladel"
+            >пошта
+            <input type="email" class="modal-input" />
+            <svg class="modal-svg">
+              <use href="./images/symbol-defs.svg#icon-poshta"></use>
+            </svg>
+          </label>
+
+          <label class="modal-ladel"
+            >коментар
+            <!-- <input
+                    type="text"
+                    placeholder="Введіть text"
+                    class="modal-input-text"
+                  /> -->
+            <textarea class="modal-input-text"></textarea>
+          </label>
+
+          <label class="modal-label-checkbox">
+            <input type="checkbox" class="input-checkbox" />
+            Погоджуюся з розсилкою та приймаю
+            <span><a href="" class="modal-link">Умови договору</a></span>
+          </label>
+          <button type="submit" class="btn-modal">Відправити</button>
+        </form>
+      </div>
+    </div>
+    <script src="./modal.js"></script>
+  </body>
+</html>
